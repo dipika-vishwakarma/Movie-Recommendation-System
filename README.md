@@ -36,7 +36,7 @@ Movie-Recommendation-System/
 ├── Credit.csv
 ├── requirements.txt
 └── README.md
-
+```
 
 ## How to Run
 1. Clone the repository.
